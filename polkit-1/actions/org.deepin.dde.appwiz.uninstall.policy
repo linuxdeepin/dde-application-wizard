@@ -3,7 +3,13 @@
 <policyconfig>
   <action id="org.deepin.dde.appwiz.uninstall">
     <description>Uninstall a package associated with a .desktop file</description>
+    <description xml:lang="zh_CN">卸载与 .desktop 文件关联的软件包</description>
+    <description xml:lang="zh_HK">卸載與 .desktop 檔案關聯的軟件包</description>
+    <description xml:lang="zh_TW">移除與 .desktop 檔案關聯的套件</description>
     <message>Authentication is required to uninstall a package.</message>
+    <message xml:lang="zh_CN">卸载软件包需要进行身份验证。</message>
+    <message xml:lang="zh_HK">卸載軟件包需要進行身份驗證。</message>
+    <message xml:lang="zh_TW">移除套件需要進行身分驗證。</message>
     <defaults>
       <allow_any>auth_admin</allow_any>
       <allow_inactive>auth_admin</allow_inactive>
@@ -14,7 +20,13 @@
   </action>
   <action id="org.deepin.dde.appwiz.uninstall.linglong">
     <description>Uninstall a Linglong bundle application</description>
+    <description xml:lang="zh_CN">卸载玲珑应用</description>
+    <description xml:lang="zh_HK">卸載玲瓏應用程式</description>
+    <description xml:lang="zh_TW">移除玲瓏應用程式</description>
     <message>Authentication is required to uninstall a Linglong bundle application.</message>
+    <message xml:lang="zh_CN">卸载玲珑应用需要进行身份验证。</message>
+    <message xml:lang="zh_HK">卸載玲瓏應用程式需要進行身份驗證。</message>
+    <message xml:lang="zh_TW">移除玲瓏應用程式需要進行身分驗證。</message>
     <defaults>
       <allow_any>auth_admin</allow_any>
       <allow_inactive>auth_admin</allow_inactive>
